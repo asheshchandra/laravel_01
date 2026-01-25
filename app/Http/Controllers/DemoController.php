@@ -64,8 +64,4 @@ class DemoController extends Controller
         //     "File Extension" => $FileExtension
         // );
     }
-
-    function IPAddress(Request $request): string{
-        return $request->ip();
-    }
 }
